@@ -1,0 +1,10 @@
+sounddevice
+mss
+Pillow
+numpy
+onnxruntime
+onnx-asr
+httpx
+pyautogui
+piper-tts
+pywin32; sys_platform == "win32"

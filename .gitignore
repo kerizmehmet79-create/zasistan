@@ -1,0 +1,18 @@
+# Sanal ortam ve Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Kisisel veriler / calisma ciktilari
+data/*
+!data/piper/
+data/piper/*.onnx
+data/piper/*.onnx.json
+!data/piper/.gitkeep
+assets/art/*_raw.png
+test_shots/
+MODEL_ENVANTERI.md
+*.log
+*.wav
+Thumbs.db
+.DS_Store
