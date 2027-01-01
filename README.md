@@ -1,6 +1,8 @@
 # Zasistan
 
-Yerel çalışan, sesle konuşan, ekranı görüp bilgisayarı kontrol edebilen bir masaüstü asistanı (Windows).
+![Demo](docs/demo.gif)
+
+Yerel çalışan, sesle konuşan, ekranı görüp bilgisayarı kontrol eden bir masaüstü asistanı (Windows).
 
 Ekranın üst-ortasında cam bir hap (pill) olarak yaşar: orb'u basılı tutup konuşursunuz, o dinler, görür, planlar, uygular ve sesle cevap verir. Alt köşelerden yayılan mavi ışıma durumu canlı gösterir.
 
